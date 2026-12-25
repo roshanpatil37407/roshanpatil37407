@@ -1,141 +1,166 @@
-# 👋 Hi, I'm Roshan Patil
+&#x20;\<div align="center">
 
-\<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=200&section=header&text=ROSHAN%20PATIL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:4776E6,100:8E54E9\&height=200\&section=header\&text=ROSHAN%20PATIL\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:667eea,100:764ba2&text=ROSHAN%20PATIL&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:667eea,100:764ba2\&text=ROSHAN%20PATIL\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Java%20Developer%20%7C%20Full%20Stack%20Developer\&descAlignY=58\&descSize=17\&animation=fadeIn)" width="100%"/>
+# Hi, I'm Roshan Patil 👋
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=667EEA&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Spring+Boot+%26+React.js+Enthusiast;Building+Responsive+Web+Applications;Passionate+About+Software+Development;Always+Learning+Something+New](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=24\&pause=1000\&color=667EEA\&center=true\&vCenter=true\&width=750\&lines=Java+Full+Stack+Developer;Spring+Boot+%26+React.js+Enthusiast;Building+Responsive+Web+Applications;Passionate+About+Software+Development;Always+Learning+Something+New)!" />
+### Software Engineer | Java Developer | Full Stack Developer
+
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Java+Developer;Spring+Boot+Developer;React.js+Enthusiast;Full+Stack+Web+Developer;Always+Learning+New+Technologies](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=6C63FF\&center=true\&vCenter=true\&width=650\&lines=Java+Developer;Spring+Boot+Developer;React.js+Enthusiast;Full+Stack+Web+Developer;Always+Learning+New+Technologies)" alt="Typing SVG" />
 
 \<br/>
 
-\<a href="[https://github.com/roshanpatil37407](https://github.com/roshanpatil37407)">
-\<img src="[https://komarev.com/ghpvc/?username=roshanpatil37407&style=for-the-badge&color=667eea&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=roshanpatil37407\&style=for-the-badge\&color=667eea\&label=PROFILE+VIEWS)"/>
-\</a>
-\<a href="[https://github.com/roshanpatil37407?tab=followers](https://github.com/roshanpatil37407?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/roshanpatil37407?style=for-the-badge&color=764ba2&label=FOLLOWERS](https://img.shields.io/github/followers/roshanpatil37407?style=for-the-badge\&color=764ba2\&label=FOLLOWERS)"/>
-\</a>
+\<a href="[https://github.com/roshanpatil37407](https://github.com/roshanpatil37407)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/roshanpatil37407/](https://www.linkedin.com/in/roshanpatil37407/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:roshanpatil37407\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<img src="[https://komarev.com/ghpvc/?username=roshanpatil37407&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=roshanpatil37407\&style=flat-square\&color=blueviolet)" alt="Profile views" />
 
 \</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-\<img align="right" width="280" src="[https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif](https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif)"/>
-
-- 👨‍💻 Software Developer passionate about building web applications.
-- 🎓 Bachelor of Computer Applications (BCA) – 2025.
-- 📍 Based in Pune, Maharashtra, India.
-- ☕ Working with Java and Spring Boot.
-- ⚛️ Building interactive interfaces with React.js.
-- 🗄️ Interested in database design and SQL.
-- 🧠 Enjoy solving programming problems and learning new technologies.
-- 🎯 Career Goal: Grow as a Full Stack Software Engineer.
-
-\<br clear="right"/>
+- 🎓 Bachelor of Computer Applications (BCA), 2025 graduate.
+- 📍 Pune, Maharashtra, India.
+- 💻 Interested in Software Engineering and Full Stack Development.
+- ☕ Working with Java, Spring Boot and Hibernate.
+- ⚛️ Building web interfaces using React.js and JavaScript.
+- 🗄️ Interested in MySQL, SQL and database management.
+- 🧩 Enjoy solving programming problems and developing practical projects.
+- 🚀 Focused on improving my software development skills.
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
-### 👨‍💻 Programming Languages
+### Programming Languages
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=java,js,python,c,cpp](https://skillicons.dev/icons?i=java,js,python,c,cpp)" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,js,python,c,cpp](https://skillicons.dev/icons?i=java,js,python,c,cpp)" alt="Programming languages" />
 \</p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)" alt="Frontend technologies" />
 \</p>
 
-### ⚙️ Backend Development
+### Backend Development
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" alt="Backend technologies" />
 \</p>
 
-**Technologies:** Core Java, Advanced Java, Spring Boot, Spring MVC, Hibernate, JPA, JDBC, Servlets, JSP, REST APIs.
+- Core Java and Advanced Java
+- Spring Boot and Spring MVC
+- Hibernate and JPA
+- JDBC, Servlets and JSP
+- RESTful APIs
 
-### 🗄️ Database Technologies
+### Database Technologies
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,mongodb,sqlite)" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,mongodb,sqlite)" alt="Database technologies" />
 \</p>
 
-**Concepts:** SQL Queries, Joins, CRUD Operations, Database Connectivity, Data Management.
+- MySQL and SQL
+- MongoDB
+- SQLite
+- CRUD Operations
+- Database Connectivity
 
-### 🛠️ Tools & Technologies
+### Tools & Technologies
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse,maven](https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse,maven)" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse](https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse)" alt="Development tools" />
 \</p>
 
-**Other Tools:** Spring Tool Suite (STS), Apache Tomcat, MySQL Workbench.
+- Spring Tool Suite (STS)
+- Apache Tomcat
+- Maven
+- Git and GitHub
+- Postman
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
 \<table>
 \<tr>
-\<td width="50%">
+\<td width="50%" valign="top">
 
 ### 🏦 Bank Management System
 
-A web-based banking application for managing customer accounts and banking transactions.
+A web-based banking application for managing customer accounts and transactions.
 
-**Tech Stack:**
+**Technologies:**
 
 - Java
 - Spring Boot
 - Spring MVC
-- Hibernate & JPA
+- Hibernate and JPA
 - MySQL
-- HTML, CSS, JavaScript
+- HTML, CSS and JavaScript
+
+**Features:**
+
+- User Registration and Login
+- Account Management
+- Deposit and Withdrawal
+- Fund Transfer
+- Transaction History
 
 \</td>
-\<td width="50%">
+\<td width="50%" valign="top">
 
 ### 📦 Inventory Management System
 
 A web application for managing products, stock records and inventory operations.
 
-**Tech Stack:**
+**Technologies:**
 
 - Java
 - Spring Boot
 - Hibernate
 - JSP
 - MySQL
-- HTML, CSS, JavaScript
+- HTML, CSS and JavaScript
+
+**Features:**
+
+- Product Management
+- CRUD Operations
+- Inventory Tracking
+- Database Integration
+- Authentication
 
 \</td>
 \</tr>
 \</table>
 
-### 💡 Other Projects
+### Other Projects
 
-- 🎬 Netflix Clone – Responsive movie streaming interface.
-- 🧮 JavaScript Calculator – Interactive calculator.
-- 🎮 Tetris Game – Browser-based game.
-- 🌐 Personal Portfolio – Developer portfolio website.
-- 🔳 QR Code Generator – QR code generation application.
+| Project                  | Description                    |
+| ------------------------ | ------------------------------ |
+| 🎬 Netflix Clone         | Responsive streaming interface |
+| 🧮 JavaScript Calculator | Interactive calculator         |
+| 🎮 Tetris Game           | Browser-based game             |
+| 🌐 Portfolio Website     | Personal developer portfolio   |
+| 🔳 QR Code Generator     | QR code generation tool        |
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 \<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=roshanpatil37407&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=roshanpatil37407\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=roshanpatil37407&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=roshanpatil37407\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=roshanpatil37407&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=roshanpatil37407\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=roshanpatil37407&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=roshanpatil37407\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages" />
 
 \<br/>\<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=roshanpatil37407&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=roshanpatil37407\&theme=tokyonight\&hide_border=true)"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=roshanpatil37407&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=roshanpatil37407\&theme=tokyonight\&hide_border=true)" alt="GitHub streak" />
 
 \</div>
 
@@ -145,62 +170,48 @@ A web application for managing products, stock records and inventory operations.
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=roshanpatil37407&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=roshanpatil37407\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=roshanpatil37407&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=roshanpatil37407\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution activity graph" />
 
 \</div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🤝 Let's Connect
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=roshanpatil37407&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=roshanpatil37407\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%"/>
+\<a href="[https://www.linkedin.com/in/roshanpatil37407/](https://www.linkedin.com/in/roshanpatil37407/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
+\</a>
+
+\<a href="mailto\:roshanpatil37407\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" alt="Email" />
+\</a>
+
+\<a href="[https://github.com/roshanpatil37407](https://github.com/roshanpatil37407)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />
+\</a>
 
 \</div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🎯 My Goals
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake"/>
-
-\</div>
-
----
-
-## 🤝 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/roshanpatil37407/](https://www.linkedin.com/in/roshanpatil37407/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="mailto\:roshanpatil37407\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/roshanpatil37407](https://github.com/roshanpatil37407)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\</div>
-
----
-
-## ⚡ A Little More About Me
-
-- 💻 I love creating web applications.
-- 🎨 Interested in creative UI design and frontend development.
-- 📚 Always exploring new technologies.
-- 🚀 Believe in continuous learning and improvement.
-- 🎯 Working towards becoming a skilled Software Engineer.
+- Improve Java and Spring Boot development skills.
+- Build scalable and maintainable web applications.
+- Learn advanced React.js concepts.
+- Strengthen problem-solving and coding skills.
+- Explore cloud technologies and software architecture.
 
 ---
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,100:764ba2\&height=120\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4776E6,100:8E54E9\&height=120\&section=footer)" width="100%" />
 
 ### ⭐ Thanks for visiting my GitHub profile!
 
-**Let's connect, collaborate and build something amazing! 🚀**
+**Keep Learning • Keep Building • Keep Growing 🚀**
 
 \</div>
